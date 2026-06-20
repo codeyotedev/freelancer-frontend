@@ -4,7 +4,7 @@ Landing page desarrollada como parte del curso "Desarrollo Web Completo". El pro
 
 ## 🚀 Demo
 
-Próximamente disponible en GitHub Pages.
+[Disponible en GitHub Pages.](https://cristhianychr.github.io/freelancer-frontend/)
 
 ## 📸 Captura del proyecto
 
